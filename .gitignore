@@ -1,0 +1,36 @@
+# ROS 2 build outputs
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local config
+venv/
+env/
+.venv/
+.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ROS bags and runtime databases
+*.bag
+*.db3
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
